@@ -1,0 +1,54 @@
+header {
+    background-color: #EBD378;
+    padding: 16px 24px;
+}
+.contenedor {
+    display: flex;
+    list-style: none; 
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+.fotojuegos {
+    width: 244px;
+    height: 156px;
+}
+.logo {
+    font-size: 48px;
+}
+.titulo {
+    font-size: 32px;
+    font-weight: bold;
+}
+.articulo {
+    background-color: beige;
+    justify-content: center;
+    border-radius: 10px;
+    padding: 20px;
+}
+.parte1 {
+    margin: 10px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 95%;
+}
+.fotos-articulo {
+    display: flex;
+    list-style: none; 
+    justify-content: center;
+    align-items: center;
+    gap: 56px;
+}
+.footer {
+    background-color: darkolivegreen;
+}
+.footer-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 20;
+    margin: 0 auto;
+    color: aliceblue;
+}
